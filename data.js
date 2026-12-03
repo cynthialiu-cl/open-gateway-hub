@@ -5,9 +5,9 @@
 var APP_DATA = {
   meta: {
     version: "2026-12-03",
-    lastUpdate: "2026-12-03 11:19",
+    lastUpdate: "2026-12-03 13:40",
     updateSchedule: "GitHub Actions 每日 10:00 自动抓取",
-    newsCount: 80,
+    newsCount: 81,
     operatorCount: 86,
     apiCount: 36,
     commercialApiCount: 20,
@@ -35,6 +35,7 @@ var APP_DATA = {
   // M1: 行业动态
   news: [
 
+    {date:"2026-12-02",cat:"tech",catName:"技术趋势",vendor:"Claro (巴西)",title:"巴西首次在公共 5G SA 网络用 Open Gateway QoD API 远程操控四足机器人: 200 公里遥控、平均时延 150 毫秒",source:"Geekiki",region:"拉美",url:"https://geekiki.com/blog/claro-ericsson-inatel-testam-controle-robo-5g-open-gateway",sourceUrl:"https://geekiki.com/blog/claro-ericsson-inatel-testam-controle-robo-5g-open-gateway",summary:"Claro 与爱立信、Inatel 在巴西完成该国首次基于公共 5G SA 网络的 Open Gateway Quality on Demand API 远程操控四足机器人演示: 11 月 29 日在圣保罗保罗大道测试, 操作员在约 200 公里外米纳斯吉拉斯州 Santa Rita do Sapucaí 通过摇杆与 VR 眼镜遥控(实时回传视频), 机器人 4 分钟内行走两个街区, 指令到物理响应平均时延 150 毫秒; QoD API 同时优先高吞吐视频与低时延控制信号, Claro CMO Marcio Carvalho 称其作用如网络快车道; 项目属 Inatel 主导的 Open Gateway for Cyber Physical Bots(Embrapii xGMobile 5G/6G 网络能力中心), 爱立信拉美南锥区研发创新 VP Edvaldo Santos 指出未来可用于消防、矿难/坍塌救援、失踪人员搜救、远程手术, 并可与 AI Agent 结合。"},
     {date:"2026-12-01",cat:"industry",catName:"行业动态",vendor:"GSMA",title:"GSMA Fusion 与 Open Gateway 亮相 MWC Doha: QoD 无人机远程操控/机场周界安防等四项演示, Future Network Summit 300+ 参会",source:"GSMA 官网",region:"全球",url:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma-fusion-open-gateway-mwc-doha",sourceUrl:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma-fusion-open-gateway-mwc-doha",summary:"GSMA 发布 MWC Doha(多哈)回顾: GSMA 展馆呈现四项 Fusion 演示 — Eonetics/XM2 基于无人机远程操控与 Cell on Wings(5G+网络切片+Open Gateway QoD API, 卡塔尔副首相与 GSMA CEO Vivek Badrinath 到场观看)、IDEMIA Public Security 生物识别(人脸/免接触指纹/虹膜)、Shabodi/Orange 机场周界智能安防(检测到威胁时用 QoD 激活优先连接与 4K 监控流)、Open Gateway/Fusion 生态展台; 举办四场 Open Gateway 圆桌(媒体娱乐 QoD 直播/远程制作、航空生物识别与数字身份、MNO 与渠道伙伴合作), 参与方含 beIN Media Group、NEP、Ooredoo、du、IDEMIA、哈马德国际机场、Gulf Air、Aduna、Slicefinity; Future Network Summit 超 300 人参会, 聚焦企业 API 需求、Open Gateway 商用化与 5G/6G NTN; 重点是从试点走向可规模化商用。"},
     {date:"2026-11-28",cat:"vendor",catName:"运营商",vendor:"Claro (巴西)",title:"Claro 计划 2027 年推出 Number Verification API V2: SIM Swap 月调用量一年内从 300 万增至 4000 万",source:"Guia de TI",region:"拉美",url:"https://guiadeti.com.br/noticias/claro-planeja-lancar-2027-api-verificacao-numero/",sourceUrl:"https://guiadeti.com.br/noticias/claro-planeja-lancar-2027-api-verificacao-numero/",summary:"Claro（巴西）数据分析与消息负责人 Ageu Dantas 在 Mobimeeting Finance + ID 2026 上披露 Open Gateway API 商用数据与路线图：计划 2027 年推出 Number Verification V2，V2 将由运营商直接、原生对接操作系统验证或发送号码（V1 为应用提交 IP 由网络核验连接归属），初期仅支持 Android 且需用户授权，与 Google 2030 年前以静默验证替代短信验证的战略对齐。现有客户包括 Itaú、TikTok、Méliuz、Lalamove、Bumble，Number Verification 月调用量 1000 万次（剔除内部消费），核验毫秒级完成而短信最长需 10 秒；Getnet 采用静默验证后 OTP 认证旅程时间缩短 66.7%、购买转化率提升 13%。SIM Swap API 调用量更高：月 4000 万次，一年前仅 300 万次。"},
     {date:"2026-11-22",cat:"industry",catName:"行业动态",vendor:"Pairpoint",title:"Pairpoint CEO 观点: 运营商该卖“信任”而非只卖连接 — Open Gateway 的 Number Verification/SIM Swap 是价值主张最清晰的早期案例",source:"Mobile Industry Review",region:"全球",url:"https://www.mobileindustryreview.com/opinion-telcos-keep-selling-connectivity-they-should-be-selling-trust/",sourceUrl:"https://www.mobileindustryreview.com/opinion-telcos-keep-selling-connectivity-they-should-be-selling-trust/",summary:"Vodafone 与住友支持的 Pairpoint CEO Zak Doffman 在 Mobile Industry Review 撰文: 据 GSMA 数据移动网络服务 58 亿用户, 运营商经 SIM/eSIM 与网络的密码学关系已完成订阅认证, 是全球规模最大的信任基础设施之一, 但长期被当作成本项低价出售; GSMA Open Gateway 下的 Number Verification 与 SIM Swap 是价值主张最清晰的早期案例 — SIM 刚被更换时银行可在高额交易授权前追加核验; 提醒行业勿过度营销: 反欺诈网络信号与基于网络密码学直接保护应用连接的置信水平不同, 后量子时代也须精确声明而非笼统宣称量子安全; 结论是运营商增长起点在于解决真实客户问题(降低复杂度、可衡量节省、降风险), 而非又一轮折扣谈判。"},
