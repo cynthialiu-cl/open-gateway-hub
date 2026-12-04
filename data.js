@@ -5,9 +5,9 @@
 var APP_DATA = {
   meta: {
     version: "2026-12-04",
-    lastUpdate: "2026-12-04 08:21",
+    lastUpdate: "2026-12-04 09:34",
     updateSchedule: "GitHub Actions 每日 10:00 自动抓取",
-    newsCount: 81,
+    newsCount: 83,
     operatorCount: 86,
     apiCount: 36,
     commercialApiCount: 20,
@@ -35,6 +35,8 @@ var APP_DATA = {
   // M1: 行业动态
   news: [
 
+    {date:"2026-12-03",cat:"tech",catName:"技术趋势",vendor:"CAMARA",title:"CAMARA Welcomes Google as a Premier Member to Advance Open, Interoperable Network APIs",source:"CAMARA 官网",region:"全球",url:"https://camaraproject.org/2026/12/03/camara-welcomes-google-as-a-premier-member-to-advance-open-interoperable-network-apis/",sourceUrl:"https://camaraproject.org/2026/12/03/camara-welcomes-google-as-a-premier-member-to-advance-open-interoperable-network-apis/",summary:"CAMARA Welcomes Google as a Premier Member to Advance Open, Interoperable Network APIs"},
+    {date:"2026-12-02",cat:"industry",catName:"行业动态",vendor:"PLDT/Smart、Globe、DITO",title:"菲律宾三家运营商在 GSMA Digital Nation Summit 签署 MoU: 通过 Open Gateway 向支付服务商与政府平台开放信任类网络 API",source:"Gadget Pilipinas",region:"东南亚",url:"https://www.gadgetpilipinas.net/2026/12/gsma-digital-nation-summit",sourceUrl:"https://www.gadgetpilipinas.net/2026/12/gsma-digital-nation-summit",summary:"GSMA Digital Nation Summit Manila 2026(11 月 4 日, 马尼拉 The Westin Manila)上, PLDT/Smart 企业业务负责人 Blums Pineda 签署谅解备忘录: 菲律宾移动运营商(PLDT/Smart、Globe Telecom、DITO Telecommunity)将通过 GSMA Open Gateway 向数字服务提供商(含支付服务商与政府平台)开放信任类网络 API, 覆盖 SIM Swap 检测、设备位置验证(交易地点是否与设备一致)、漫游状态、号码验证等实时信任信号; GSMA 调研显示 76% 的菲律宾消费者深度担忧诈骗、62% 因此回避特定联系人或交易, 菲律宾在 GSMA Digital Nations Index 2026 的 11 个东盟市场中并列第三; PLDT Enterprise 已将网络信号产品化为 SmartSafe 套件(SilentAccess 免 OTP 认证、NetIdentity 识别 SIM/设备更换、GeoCheck 交易位置校验、RoamStatus 漫游状态, 其中 GeoCheck/NetIdentity/RoamStatus 已于 10 月上市, SmartSafe 背后的 GSMA 认证工作 8 月已由本站报道)。"},
     {date:"2026-12-02",cat:"tech",catName:"技术趋势",vendor:"Claro (巴西)",title:"巴西首次在公共 5G SA 网络用 Open Gateway QoD API 远程操控四足机器人: 200 公里遥控、平均时延 150 毫秒",source:"Geekiki",region:"拉美",url:"https://geekiki.com/blog/claro-ericsson-inatel-testam-controle-robo-5g-open-gateway",sourceUrl:"https://geekiki.com/blog/claro-ericsson-inatel-testam-controle-robo-5g-open-gateway",summary:"Claro 与爱立信、Inatel 在巴西完成该国首次基于公共 5G SA 网络的 Open Gateway Quality on Demand API 远程操控四足机器人演示: 11 月 29 日在圣保罗保罗大道测试, 操作员在约 200 公里外米纳斯吉拉斯州 Santa Rita do Sapucaí 通过摇杆与 VR 眼镜遥控(实时回传视频), 机器人 4 分钟内行走两个街区, 指令到物理响应平均时延 150 毫秒; QoD API 同时优先高吞吐视频与低时延控制信号, Claro CMO Marcio Carvalho 称其作用如网络快车道; 项目属 Inatel 主导的 Open Gateway for Cyber Physical Bots(Embrapii xGMobile 5G/6G 网络能力中心), 爱立信拉美南锥区研发创新 VP Edvaldo Santos 指出未来可用于消防、矿难/坍塌救援、失踪人员搜救、远程手术, 并可与 AI Agent 结合。"},
     {date:"2026-12-01",cat:"industry",catName:"行业动态",vendor:"GSMA",title:"GSMA Fusion 与 Open Gateway 亮相 MWC Doha: QoD 无人机远程操控/机场周界安防等四项演示, Future Network Summit 300+ 参会",source:"GSMA 官网",region:"全球",url:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma-fusion-open-gateway-mwc-doha",sourceUrl:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma-fusion-open-gateway-mwc-doha",summary:"GSMA 发布 MWC Doha(多哈)回顾: GSMA 展馆呈现四项 Fusion 演示 — Eonetics/XM2 基于无人机远程操控与 Cell on Wings(5G+网络切片+Open Gateway QoD API, 卡塔尔副首相与 GSMA CEO Vivek Badrinath 到场观看)、IDEMIA Public Security 生物识别(人脸/免接触指纹/虹膜)、Shabodi/Orange 机场周界智能安防(检测到威胁时用 QoD 激活优先连接与 4K 监控流)、Open Gateway/Fusion 生态展台; 举办四场 Open Gateway 圆桌(媒体娱乐 QoD 直播/远程制作、航空生物识别与数字身份、MNO 与渠道伙伴合作), 参与方含 beIN Media Group、NEP、Ooredoo、du、IDEMIA、哈马德国际机场、Gulf Air、Aduna、Slicefinity; Future Network Summit 超 300 人参会, 聚焦企业 API 需求、Open Gateway 商用化与 5G/6G NTN; 重点是从试点走向可规模化商用。"},
     {date:"2026-11-28",cat:"vendor",catName:"运营商",vendor:"Claro (巴西)",title:"Claro 计划 2027 年推出 Number Verification API V2: SIM Swap 月调用量一年内从 300 万增至 4000 万",source:"Guia de TI",region:"拉美",url:"https://guiadeti.com.br/noticias/claro-planeja-lancar-2027-api-verificacao-numero/",sourceUrl:"https://guiadeti.com.br/noticias/claro-planeja-lancar-2027-api-verificacao-numero/",summary:"Claro（巴西）数据分析与消息负责人 Ageu Dantas 在 Mobimeeting Finance + ID 2026 上披露 Open Gateway API 商用数据与路线图：计划 2027 年推出 Number Verification V2，V2 将由运营商直接、原生对接操作系统验证或发送号码（V1 为应用提交 IP 由网络核验连接归属），初期仅支持 Android 且需用户授权，与 Google 2030 年前以静默验证替代短信验证的战略对齐。现有客户包括 Itaú、TikTok、Méliuz、Lalamove、Bumble，Number Verification 月调用量 1000 万次（剔除内部消费），核验毫秒级完成而短信最长需 10 秒；Getnet 采用静默验证后 OTP 认证旅程时间缩短 66.7%、购买转化率提升 13%。SIM Swap API 调用量更高：月 4000 万次，一年前仅 300 万次。"},
@@ -115,8 +117,8 @@ var APP_DATA = {
     {date:"2025-04-01",cat:"tech",catName:"技术趋势",vendor:"中国三大运营商",title:"中国电信联合移动、联通基于 Open Gateway 标准实现 5G QoD 三网能力对接与平台互通",source:"百度百科",region:"中国内地",url:"https://baike.baidu.com/item/GSMA Open Gateway/64211582"},
     {date:"2025-03-04",cat:"policy",catName:"政策",vendor:"中国信通院",title:"中国信通院正式加入 GSMA Open Gateway 倡议，签署合作备忘录",source:"百度百科",region:"中国内地",url:"#"},
     {date:"2024-03-26",cat:"industry",catName:"行业",vendor:"中国三大运营商",title:"中国移动、电信、联通发布商用 OTP API，中国成为全球首个推出 GSMA Open Gateway OTP API 的市场",source:"百度百科",region:"中国内地",url:"#"},
-    {date:"2023-02-27",cat:"policy",catName:"政策",vendor:"GSMA",title:"GSMA 在 MWC 巴塞罗那正式发布 Open Gateway 倡议，21 家运营商签署备忘录，8 个通用 API",source:"百度百科/GSMA",region:"全球",url:"#"},
-    {date:"2026-12-03",cat:"tech",catName:"技术趋势",vendor:"CAMARA",title:"CAMARA Welcomes Google as a Premier Member to Advance Open, Interoperable Network APIs",source:"CAMARA 官网",region:"全球",url:"https://camaraproject.org/2026/12/03/camara-welcomes-google-as-a-premier-member-to-advance-open-interoperable-network-apis/",sourceUrl:"https://camaraproject.org/2026/12/03/camara-welcomes-google-as-a-premier-member-to-advance-open-interoperable-network-apis/",summary:"CAMARA Welcomes Google as a Premier Member to Advance Open, Interoperable Network APIs"}
+    {date:"2023-02-27",cat:"policy",catName:"政策",vendor:"GSMA",title:"GSMA 在 MWC 巴塞罗那正式发布 Open Gateway 倡议，21 家运营商签署备忘录，8 个通用 API",source:"百度百科/GSMA",region:"全球",url:"#"}
+
   ],
   newsSources:["GSMA 官网/新闻","CAMARA GitHub/Linux Foundation","行业媒体(5GWorldPro/Asia Tech Journal/Computer Weekly)","运营商官网/新闻中心","财经产业媒体","政府监管机构","研报智库(麦肯锡/GSMA)","微信公众号","MWC 大会公告","Pyxis.tech","EIN Presswire","Briefpedia","中国工信新闻网","APIs.io","LinkedIn"],
   // M2: 运营商能力对标
