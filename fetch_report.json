@@ -1,10 +1,23 @@
 {
-  "fetchTime": "2026-12-09 09:39",
-  "version": "2026-12-09",
+  "fetchTime": "2026-12-10 09:43",
+  "version": "2026-12-10",
   "camaraReleasesChecked": 14,
   "camaraUpdates": [],
   "gsmaNewsFetched": 30,
-  "newNewsAdded": 0,
-  "newNewsItems": [],
+  "newNewsAdded": 2,
+  "newNewsItems": [
+    {
+      "date": "2026-12-09",
+      "title": "Romania Orange Vodafone Work Together",
+      "url": "https://www.gsma.com/solutions-and-impact/gsma-open-gateway/romania-orange-vodafone-work-together/",
+      "category": "press-release"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "TELUS Joins CAMARA as Premier Member, Strengthening North American Collaboration on Open Network APIs",
+      "url": "https://camaraproject.org/2026/12/09/telus-joins-camara-as-premier-member-strengthening-north-american-collaboration-on-open-network-apis/",
+      "category": "camara-news"
+    }
+  ],
   "gsmaResourcesFetched": 0
 }
