@@ -5,7 +5,7 @@
 var APP_DATA = {
   meta: {
     version: "2026-12-11",
-    lastUpdate: "2026-12-11 03:04",
+    lastUpdate: "2026-12-11 22:12",
     updateSchedule: "GitHub Actions 每日 10:00 自动抓取",
     newsCount: 89,
     operatorCount: 86,
