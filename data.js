@@ -4,10 +4,10 @@
 // 历史新闻保留: 新动态追加到列表顶部，不删除旧数据
 var APP_DATA = {
   meta: {
-    version: "2026-12-16",
-    lastUpdate: "2026-12-16 22:58",
+    version: "2026-12-17",
+    lastUpdate: "2026-12-17 09:40",
     updateSchedule: "GitHub Actions 每日 10:00 自动抓取",
-    newsCount: 93,
+    newsCount: 95,
     operatorCount: 86,
     apiCount: 36,
     commercialApiCount: 20,
@@ -35,6 +35,8 @@ var APP_DATA = {
   // M1: 行业动态
   news: [
 
+    {date:"2026-12-16",cat:"partner",catName:"渠道伙伴",vendor:"PAiCore/GSMA",title:"PAiCore 正式加入 GSMA Open Gateway 渠道伙伴计划: 以开源电信信令技术助力 CAMARA 网络 API 生态, 同期已获 3 项认证",source:"GSMA 官网",region:"全球",url:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/paicore-technology-gsma-open-gateway-channel-partner/",sourceUrl:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/paicore-technology-gsma-open-gateway-channel-partner/",summary:"网络 API 平台商 PAiCore Technology 宣布加入 GSMA Open Gateway 渠道伙伴计划(官方公告巴塞罗那 12 月 15 日, GSMA 页面 12 月 16 日发布), 将其源自 2003 年 Mobicents 项目、深耕 20 余年的开源电信信令专长与电信级平台带入标准化 CAMARA 网络 API 生态, 帮助运营商以一致接口开放 Silent Authentication/SIM Swap/匿名化设备位置等能力; 其差异化在于完全开源的技术底座(运营商可自主部署审查, 不受闭源模式约束), 与 GSMA 及 Linux Foundation 通过开源 CAMARA 推动行业的初衷一致; 同期其开源 Network API Gateway 已累计获得 3 项 GSMA Open Gateway 软件产品类认证(Authorization Code 流程): Number Verification v1.0.0(ICM r0.2.1, 12-08 生效)、Number Verification v2.1.0(ICM r3.3, 12-10 生效)与 SimSwap v2.1.0(ICM r3.3, 12-10 生效), 为其八项计划认证 API 中的前两项 API; GSMA 网络负责人 Henry Calvert 表示生态增长依赖跨行业协作, PAiCore 的开源信令与工程专长将助力网络 API 采纳提速。"},
+    {date:"2026-12-15",cat:"industry",catName:"行业动态",vendor:"GSMA",title:"GSMA 官宣: Open Gateway 三年投资计划收尾, 网络 API 工作转入 Fusion 与 5G/6G 扩展变现计划 — 300+ 运营商、54 个市场发布、CAMARA 70+ API",source:"GSMA 官网",region:"全球",url:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/future-of-network-apis-gsma-open-gateway-fusion",sourceUrl:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/future-of-network-apis-gsma-open-gateway-fusion",summary:"GSMA Open Gateway & Fusion 营销总监 Justin Paul 12 月 15 日发文回应业界对「GSMA 三年 Open Gateway 投资计划收尾后是否放弃网络 API」的担忧, 明确 GSMA 承诺不减: 其一, Open Gateway 阶段目标已完成 — 300+ 运营商已可使用网络 API、54 个市场发布、CAMARA 提供 70+ 网络 API、86% 以上运营商已上线一项及以上 API 服务, 行业已从技术采纳曲线的「早期采用者」进入「早期大众」阶段; 其二, 遗产结构保留 — 区域冠军机制、渠道伙伴计划、自动 API 认证流程、部署地图、案例库与开发者沙盒继续作为 GSMA 核心服务, Open Gateway 作为营销项目停止运作, 网络 API 仍将是 2027 年 MWC 巴塞罗那/上海/多哈 Future Network Forum 与 Future Network Summit 的核心议题; 其三, Fusion 计划 2027 年继续并扩大, 聚焦「如何更好触达企业、驱动最终用户采纳」, 企业与渠道伙伴对接将把企业需求侧与运营商供给侧连接, 并作为 GSMA 未来三年 5G/6G 扩展与变现计划的重要组成部分; 文章并预判 AI 代理(Agentic AI)与 MCP 将成为网络 API 的最大消费方, 定位/隐私信任与 SoR 需求声明机制是下一阶段关键抓手。"},
     {date:"2026-12-15",cat:"tech",catName:"技术趋势",vendor:"Mplify/AT&T/GSMA",title:"Mplify 经 GSMA Open Telco AI 向 AT&T OTel 2.5 电信大模型贡献标准材料: Agentic LSO 与 CAMARA API 对齐, 打通固定+移动网络自动化",source:"Mplify 官网",region:"北美",url:"https://www.mplify.net/news/mplify-advances-agentic-lso-with-contribution-to-atts-otel-2-5-part-of-gsma-open-telco-ai",sourceUrl:"https://www.mplify.net/news/mplify-advances-agentic-lso-with-contribution-to-atts-otel-2-5-part-of-gsma-open-telco-ai",summary:"全球 NaaS 联盟 Mplify 12 月 15 日宣布, 经 GSMA Open Telco AI 向 AT&T 电信专用大模型 OTel 2.5 贡献选定标准材料(含基于电信规范的合成问答、技术文档、代码、配置与 schema, 覆盖网络 API、服务架构、运营与性能要求), 支撑 AI 代理自动完成跨提供商的 NaaS 供应链流程(可用性查询、性能协商、报价、下单与交付管理); 其 Agentic LSO 架构与 Agent Blueprints 定义 AI 代理在限定权限与人工监督下使用标准化 LSO API 的方式, NaaS Federation 框架解决跨生态的代理发现、身份与授权信任问题; 该贡献与其既有 GSMA Open Gateway 合作互补 — Mplify LSO 服务编排 API 已与 CAMARA 移动网络 API 对齐, GSMA 网络负责人 Henry Calvert 称双方合作把有线与无线网络能力结合, 支持企业应用跨环境的端到端连接需求; Mplify 将持续为后续 OTel 版本贡献标准知识。"},
     {date:"2026-12-10",cat:"industry",catName:"行业动态",vendor:"PAiCore",title:"PAiCore 通过 GSMA Open Gateway 认证: Number Verification v1.0.0, 为其八项计划认证 API 的首项",source:"PAiCore 官网",region:"全球",url:"https://paicore.tech/news/paicore-technology-is-now-gsma-open-gateway-certified-for-number-verification-v1-0-0/",sourceUrl:"https://paicore.tech/news/paicore-technology-is-now-gsma-open-gateway-certified-for-number-verification-v1-0-0/",summary:"网络 API 平台商 PAiCore Technology 12 月 10 日宣布通过 GSMA Open Gateway Certification Program 的 Number Verification v1.0.0 认证(软件产品类), 证书自 2026 年 12 月 8 日生效, 基于 ICM r0.2.1, 覆盖 POST /verify 与 GET /device-phone-number 两个 API 操作及 Authorization Code 授权流程, 于 PAiCore Lab 完成测试并确认完全符合 Open Gateway 技术规范; 这是其八项计划认证 API 中的第一项, 其余七项为 Silent Authentication、SIM Swap、Location Verification、Location Retrieval、Geofencing Subscriptions、KYC Age Verification 与 OTP SMS; 其 Network API Gateway 复用运营商既有信令基础设施(RADIUS accounting/SS7 MAP/Diameter Sh 做网络侧验证, TS.43 运营商令牌做 SIM 侧验证), 无需替换现有系统, 实现开源可审查且不按调用量收费; 认证价值在于运营商可基于既有信令网向企业提供跨网络一致、可互操作的标准化验证能力。"},
     {date:"2026-12-09",cat:"industry",catName:"行业动态",vendor:"GSMA",title:"GSMA 博客: 信任类网络 API 如何阻断数字欺诈 — 金融服务场景的信任层方法论",source:"GSMA 官网博客",region:"全球",url:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma_resources/network-apis-fraud-prevention-financial-services/",sourceUrl:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/gsma_resources/network-apis-fraud-prevention-financial-services/",summary:"GSMA 开放网关团队(Shweta Rana)发文阐述网络 API 在金融服务反欺诈中的信任层定位: 欺诈规模方面, 2024 年英国支付欺诈损失 11.7 亿英镑(UK Finance), 美国消费者报告损失超 125 亿美元、同比增 25%(FTC), AI 合成身份与社工攻击使传统 OTP/密码防线承压; 核心信号为四项 — Number Verification(会话号码与账户持有者注册号码静默比对)、SIM/Device Swap(支付或账户恢复前的关键风险信号)、Device Location(设备是否处于预期区域)、Number Recycle(号码用户是否变更); 新兴趋势是银行将静默 Number Verification 与 SIM Swap 组合, 在转账前触发阶梯式认证(step-up authentication); 对消费者减少 OTP 依赖、对银行提升欺诈检出率与通过率、降低误报与损失; 文章强调网络信号指示风险而非欺诈本身, 须以目的限定、用户同意、数据最小化等隐私设计为前提, 并建议企业从试点验证价值后规模化; 该文是 GSMA 行业系列博客(航空/汽车/媒体娱乐)之一。"},
@@ -127,8 +129,8 @@ var APP_DATA = {
     {date:"2025-04-01",cat:"tech",catName:"技术趋势",vendor:"中国三大运营商",title:"中国电信联合移动、联通基于 Open Gateway 标准实现 5G QoD 三网能力对接与平台互通",source:"百度百科",region:"中国内地",url:"https://baike.baidu.com/item/GSMA Open Gateway/64211582"},
     {date:"2025-03-04",cat:"policy",catName:"政策",vendor:"中国信通院",title:"中国信通院正式加入 GSMA Open Gateway 倡议，签署合作备忘录",source:"百度百科",region:"中国内地",url:"#"},
     {date:"2024-03-26",cat:"industry",catName:"行业",vendor:"中国三大运营商",title:"中国移动、电信、联通发布商用 OTP API，中国成为全球首个推出 GSMA Open Gateway OTP API 的市场",source:"百度百科",region:"中国内地",url:"#"},
-    {date:"2023-02-27",cat:"policy",catName:"政策",vendor:"GSMA",title:"GSMA 在 MWC 巴塞罗那正式发布 Open Gateway 倡议，21 家运营商签署备忘录，8 个通用 API",source:"百度百科/GSMA",region:"全球",url:"#"},
-    {date:"2026-12-16",cat:"partner",catName:"渠道伙伴",vendor:"GSMA",title:"Paicore Technology Gsma Open Gateway Channel Partner",source:"GSMA 官网",region:"全球",url:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/paicore-technology-gsma-open-gateway-channel-partner/",sourceUrl:"https://www.gsma.com/solutions-and-impact/gsma-open-gateway/paicore-technology-gsma-open-gateway-channel-partner/",summary:"Paicore Technology Gsma Open Gateway Channel Partner"}
+    {date:"2023-02-27",cat:"policy",catName:"政策",vendor:"GSMA",title:"GSMA 在 MWC 巴塞罗那正式发布 Open Gateway 倡议，21 家运营商签署备忘录，8 个通用 API",source:"百度百科/GSMA",region:"全球",url:"#"}
+
   ],
   newsSources:["GSMA 官网/新闻","CAMARA GitHub/Linux Foundation","行业媒体(5GWorldPro/Asia Tech Journal/Computer Weekly)","运营商官网/新闻中心","财经产业媒体","政府监管机构","研报智库(麦肯锡/GSMA)","微信公众号","MWC 大会公告","Pyxis.tech","EIN Presswire","Briefpedia","中国工信新闻网","APIs.io","LinkedIn"],
   // M2: 运营商能力对标
@@ -163,28 +165,28 @@ var APP_DATA = {
   ],
   // CAMARA API 清单 (名称与 camaraproject.org 官方一致)
   camaraAPIs:[
-    {name:"Number Verification",desc:"验证手机号与设备 SIM 一致性(无 SMS OTP)",status:"Stable",version: "2026-12-16",releaseTag:"r4.2",category:"认证与反欺诈",launchMarkets:35,camaraUrl:"https://camaraproject.org/number-verification/"},
-    {name:"Sim Swap",desc:"检测 SIM 卡近期是否被更换",status:"Stable",version: "2026-12-16",releaseTag:"r4.3",category:"认证与反欺诈",launchMarkets:40,camaraUrl:"https://camaraproject.org/sim-swap/"},
-    {name:"Device Status",desc:"设备在线/漫游/离线状态查询",status:"Stable",version: "2026-12-16",releaseTag:"r2.2",category:"设备信息",launchMarkets:20,camaraUrl:"https://github.com/camaraproject/DeviceStatus"},
-    {name:"Device Roaming Status",desc:"设备漫游状态及所在国家",status:"Stable",version: "2026-12-16",releaseTag:"r2.3",category:"设备信息",launchMarkets:18,camaraUrl:"https://camaraproject.org/device-roaming-status/"},
-    {name:"Device Reachability Status",desc:"设备是否可通过 SMS/数据到达",status:"Stable",version: "2026-12-16",releaseTag:"r2.3",category:"设备信息",launchMarkets:15,camaraUrl:"https://camaraproject.org/device-reachability-status/"},
-    {name:"Location Verification",desc:"设备位置验证(地理围栏)",status:"Stable",version: "2026-12-16",releaseTag:"r3.2",category:"位置服务",launchMarkets:12,camaraUrl:"https://camaraproject.org/location-verification/"},
-    {name:"Quality on Demand",desc:"按需请求网络质量保障(延迟/带宽)",status:"Stable",version: "2026-12-16",releaseTag:"r4.3",category:"网络质量",launchMarkets:8,camaraUrl:"https://camaraproject.org/quality-on-demand/"},
-    {name:"Know Your Customer Match",desc:"KYC 身份信息匹配验证",status:"Stable",version: "2026-12-16",releaseTag:"r3.2",category:"认证与反欺诈",launchMarkets:10,camaraUrl:"https://camaraproject.org/know-your-customer-match/"},
-    {name:"Know Your Customer Age Verification",desc:"年龄验证(是否成年)",status:"Stable",version: "2026-12-16",releaseTag:"r3.2",category:"认证与反欺诈",launchMarkets:8,camaraUrl:"https://camaraproject.org/know-your-customer-age-verification/"},
-    {name:"One Time Password SMS",desc:"标准化 OTP 短信发送",status:"Stable",version: "2026-12-16",releaseTag:"r4.3",category:"认证与反欺诈",launchMarkets:25,camaraUrl:"https://camaraproject.org/one-time-password-sms/"},
-    {name:"Carrier Billing",desc:"运营商计费/代扣费 API",status:"Stable",version: "2026-12-16",releaseTag:"r3.2",category:"计费与支付",launchMarkets:12,camaraUrl:"https://camaraproject.org/carrier-billing/"},
-    {name:"Call Forwarding Signal",desc:"呼叫转移状态检测(反欺诈)",status:"Stable",version: "2026-12-16",releaseTag:"r4.3",category:"认证与反欺诈",launchMarkets:6,camaraUrl:"https://camaraproject.org/call-forwarding-signal/"},
-    {name:"Device Swap",desc:"检测设备是否被更换",status:"Stable",version: "2026-12-16",releaseTag:"r4.3",category:"设备信息",launchMarkets:10,camaraUrl:"https://camaraproject.org/device-swap/"},
-    {name:"Silent Authentication",desc:"无感网络认证(替代 SMS OTP，Number Verification 的高级模式)",status:"Stable",version: "2026-12-16",releaseTag:"r3.2",category:"认证与反欺诈",launchMarkets:5,camaraUrl:"https://github.com/camaraproject/SilentAuthentication"},
-    {name:"Simple Edge Discovery",desc:"边缘计算节点发现与路由",status:"Stable",version: "2026-12-16",releaseTag:"r3.3",category:"边缘计算",launchMarkets:3,camaraUrl:"https://camaraproject.org/simple-edge-discovery/"},
-    {name:"Population Density Data",desc:"区域人口密度估算数据",status:"Stable",version: "2026-12-16",releaseTag:"r4.3",category:"位置服务",launchMarkets:2,camaraUrl:"https://camaraproject.org/population-density-data/"},
-    {name:"IoT SIM Fraud Prevention",desc:"物联网 SIM 卡防欺诈(中国电信贡献)",status:"Beta",version: "2026-12-16",releaseTag:"Beta",category:"物联网安全",launchMarkets:1,camaraUrl:"https://camaraproject.org/iot-sim-fraud-prevention/"},
-    {name:"QoS Booking",desc:"预约特定时间地点的网络质量保障",status:"Beta",version: "2026-12-16",releaseTag:"r2.3",category:"网络质量",launchMarkets:1,camaraUrl:"https://camaraproject.org/qos-booking/"},
-    {name:"Blockchain Public Address",desc:"手机号关联区块链地址(DID)",status:"Stable",version: "2026-12-16",releaseTag:"r2.2",category:"计费与支付",launchMarkets:1,camaraUrl:"https://camaraproject.org/blockchain-public-address/"},
-    {name:"Scam Signal",desc:"通话欺诈信号检测(英国银行业反欺诈)",status:"Stable",version: "2026-12-16",releaseTag:"r3.2",category:"认证与反欺诈",launchMarkets:1,camaraUrl:"https://camaraproject.org/scam-signal/"},
-    {name:"Number Recycling",desc:"手机号是否被回收重新分配",status:"Stable",version: "2026-12-16",releaseTag:"r3.3",category:"认证与反欺诈",launchMarkets:2,camaraUrl:"https://camaraproject.org/number-recycling/"},
-    {name:"Location Retrieval",desc:"设备地理位置获取(基于网络数据)",status:"Stable",version: "2026-12-16",releaseTag:"r3.2",category:"位置服务",launchMarkets:5,camaraUrl:"https://camaraproject.org/location-retrieval/"}
+    {name:"Number Verification",desc:"验证手机号与设备 SIM 一致性(无 SMS OTP)",status:"Stable",version: "2026-12-17",releaseTag:"r4.2",category:"认证与反欺诈",launchMarkets:35,camaraUrl:"https://camaraproject.org/number-verification/"},
+    {name:"Sim Swap",desc:"检测 SIM 卡近期是否被更换",status:"Stable",version: "2026-12-17",releaseTag:"r4.3",category:"认证与反欺诈",launchMarkets:40,camaraUrl:"https://camaraproject.org/sim-swap/"},
+    {name:"Device Status",desc:"设备在线/漫游/离线状态查询",status:"Stable",version: "2026-12-17",releaseTag:"r2.2",category:"设备信息",launchMarkets:20,camaraUrl:"https://github.com/camaraproject/DeviceStatus"},
+    {name:"Device Roaming Status",desc:"设备漫游状态及所在国家",status:"Stable",version: "2026-12-17",releaseTag:"r2.3",category:"设备信息",launchMarkets:18,camaraUrl:"https://camaraproject.org/device-roaming-status/"},
+    {name:"Device Reachability Status",desc:"设备是否可通过 SMS/数据到达",status:"Stable",version: "2026-12-17",releaseTag:"r2.3",category:"设备信息",launchMarkets:15,camaraUrl:"https://camaraproject.org/device-reachability-status/"},
+    {name:"Location Verification",desc:"设备位置验证(地理围栏)",status:"Stable",version: "2026-12-17",releaseTag:"r3.2",category:"位置服务",launchMarkets:12,camaraUrl:"https://camaraproject.org/location-verification/"},
+    {name:"Quality on Demand",desc:"按需请求网络质量保障(延迟/带宽)",status:"Stable",version: "2026-12-17",releaseTag:"r4.3",category:"网络质量",launchMarkets:8,camaraUrl:"https://camaraproject.org/quality-on-demand/"},
+    {name:"Know Your Customer Match",desc:"KYC 身份信息匹配验证",status:"Stable",version: "2026-12-17",releaseTag:"r3.2",category:"认证与反欺诈",launchMarkets:10,camaraUrl:"https://camaraproject.org/know-your-customer-match/"},
+    {name:"Know Your Customer Age Verification",desc:"年龄验证(是否成年)",status:"Stable",version: "2026-12-17",releaseTag:"r3.2",category:"认证与反欺诈",launchMarkets:8,camaraUrl:"https://camaraproject.org/know-your-customer-age-verification/"},
+    {name:"One Time Password SMS",desc:"标准化 OTP 短信发送",status:"Stable",version: "2026-12-17",releaseTag:"r4.3",category:"认证与反欺诈",launchMarkets:25,camaraUrl:"https://camaraproject.org/one-time-password-sms/"},
+    {name:"Carrier Billing",desc:"运营商计费/代扣费 API",status:"Stable",version: "2026-12-17",releaseTag:"r3.2",category:"计费与支付",launchMarkets:12,camaraUrl:"https://camaraproject.org/carrier-billing/"},
+    {name:"Call Forwarding Signal",desc:"呼叫转移状态检测(反欺诈)",status:"Stable",version: "2026-12-17",releaseTag:"r4.3",category:"认证与反欺诈",launchMarkets:6,camaraUrl:"https://camaraproject.org/call-forwarding-signal/"},
+    {name:"Device Swap",desc:"检测设备是否被更换",status:"Stable",version: "2026-12-17",releaseTag:"r4.3",category:"设备信息",launchMarkets:10,camaraUrl:"https://camaraproject.org/device-swap/"},
+    {name:"Silent Authentication",desc:"无感网络认证(替代 SMS OTP，Number Verification 的高级模式)",status:"Stable",version: "2026-12-17",releaseTag:"r3.2",category:"认证与反欺诈",launchMarkets:5,camaraUrl:"https://github.com/camaraproject/SilentAuthentication"},
+    {name:"Simple Edge Discovery",desc:"边缘计算节点发现与路由",status:"Stable",version: "2026-12-17",releaseTag:"r3.3",category:"边缘计算",launchMarkets:3,camaraUrl:"https://camaraproject.org/simple-edge-discovery/"},
+    {name:"Population Density Data",desc:"区域人口密度估算数据",status:"Stable",version: "2026-12-17",releaseTag:"r4.3",category:"位置服务",launchMarkets:2,camaraUrl:"https://camaraproject.org/population-density-data/"},
+    {name:"IoT SIM Fraud Prevention",desc:"物联网 SIM 卡防欺诈(中国电信贡献)",status:"Beta",version: "2026-12-17",releaseTag:"Beta",category:"物联网安全",launchMarkets:1,camaraUrl:"https://camaraproject.org/iot-sim-fraud-prevention/"},
+    {name:"QoS Booking",desc:"预约特定时间地点的网络质量保障",status:"Beta",version: "2026-12-17",releaseTag:"r2.3",category:"网络质量",launchMarkets:1,camaraUrl:"https://camaraproject.org/qos-booking/"},
+    {name:"Blockchain Public Address",desc:"手机号关联区块链地址(DID)",status:"Stable",version: "2026-12-17",releaseTag:"r2.2",category:"计费与支付",launchMarkets:1,camaraUrl:"https://camaraproject.org/blockchain-public-address/"},
+    {name:"Scam Signal",desc:"通话欺诈信号检测(英国银行业反欺诈)",status:"Stable",version: "2026-12-17",releaseTag:"r3.2",category:"认证与反欺诈",launchMarkets:1,camaraUrl:"https://camaraproject.org/scam-signal/"},
+    {name:"Number Recycling",desc:"手机号是否被回收重新分配",status:"Stable",version: "2026-12-17",releaseTag:"r3.3",category:"认证与反欺诈",launchMarkets:2,camaraUrl:"https://camaraproject.org/number-recycling/"},
+    {name:"Location Retrieval",desc:"设备地理位置获取(基于网络数据)",status:"Stable",version: "2026-12-17",releaseTag:"r3.2",category:"位置服务",launchMarkets:5,camaraUrl:"https://camaraproject.org/location-retrieval/"}
   ],
   apiCategories:["认证与反欺诈","设备信息","位置服务","网络质量","计费与支付","边缘计算","物联网安全"],
   // 热力矩阵: 运营商 x API 能力
